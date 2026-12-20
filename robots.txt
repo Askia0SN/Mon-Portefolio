@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://askia0sn.github.io/Portefolio_K/sitemap.xml
